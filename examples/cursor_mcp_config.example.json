@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "zaim": {
+      "command": "uvx",
+      "args": [
+        "--from",
+        "git+https://github.com/taka392/zaim-mcp.git",
+        "zaim-mcp"
+      ],
+      "env": {
+        "ZAIM_CONSUMER_KEY": "<consumer key>",
+        "ZAIM_CONSUMER_SECRET": "<consumer secret>",
+        "ZAIM_ACCESS_TOKEN": "<access token from zaim-mcp-auth>",
+        "ZAIM_ACCESS_TOKEN_SECRET": "<access token secret from zaim-mcp-auth>"
+      }
+    }
+  }
+}
